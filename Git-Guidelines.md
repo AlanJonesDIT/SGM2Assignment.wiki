@@ -9,10 +9,11 @@
 `git checkout -b *****`  
 -where ***** is the name of your own branch
 
-4. You will see the name of the newly created branch appended to the end of your current directory in the shell  
+4. You will see the name of the newly created branch appended to the end of your current directory in the shell.  
+
 This is the branch you will need to work in so that when you make a commit it will be added to this branch. Pull requests can later be made to merge the changes to this branch into the master branch.
 
-## Commits
+## Committing your work
 When finished a section of work you need to commit to your own branch  
 1. Check current status of files that have been modified  
 `git status`
